@@ -1,0 +1,29 @@
+﻿<h1>Index Informacion</h1>
+<ul>
+    <li>
+        <a asp-controller="Informacion"
+        asp-action="ControladorVista">Controlador---->Vista</a>
+    </li>
+    <li>
+        <a asp-controller="Informacion"
+           asp-action="ControladorVistaModel">Controlador Vista Model</a>
+    </li>
+    <li>
+        @*Esta es la forma de crear rutas y enviar datos en las mismas :)*@
+        @Html.ActionLink("Vista Controlador Get","VistaControladorGet","Informacion",
+        new{saludo="Hola que tal ", year=2025})
+    </li>
+    <li>
+    @*podemos enbiar variables o no enviarlas como en este caso y en el controller controlar*@
+    @Html.ActionLink("Vista Controlador Get","VistaControladorGet","Informacion",
+    new { year = 2025 })
+    </li>
+    <li>
+        @*podemos enbiar variables o no enviarlas como en este caso y en el controller controlar*@
+        @Html.ActionLink("Vista Controlador Get","VistaControladorGet","Informacion",
+                new {saludo="Hola que tal"})
+    </li>
+    <li>
+        <a asp-controller="Informacion" asp-action="ViewControllerPost">Vista controller Post</a>
+    </li>
+</ul>

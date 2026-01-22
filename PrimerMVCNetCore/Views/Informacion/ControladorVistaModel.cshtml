@@ -1,0 +1,10 @@
+﻿ @model Persona
+ <h1 style="color:blue;">Controlador --> View Model</h1>
+@if (Model != null)
+{
+    <h2 style="color:red">@Model.Nombre - @Model.Email - @Model.Edad</h2>
+}
+else
+{
+    <h2>No hay un modelo asignado</h2>
+}
